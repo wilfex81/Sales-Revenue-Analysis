@@ -32,3 +32,7 @@ Management wants to understand what is making money, what isn’t, and why.
 ### Actionable Decisions
 
 - Which products or regions should be expanded, fixed, or dropped?
+
+### Dashboard
+
+<img width="1383" height="955" alt="image" src="https://github.com/user-attachments/assets/e7c3d017-d0dc-407f-ac69-46dcb59cd59b" />
